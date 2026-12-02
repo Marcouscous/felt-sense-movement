@@ -22,6 +22,7 @@
   --color-save-event-bg:        #fff9dc;   /* Save Event button — all screen sizes */
   --color-learn-more-hover:     #f0e5ff;
   --color-carousel-placeholder: #e3e3e3;   /* carousel slide placeholder */
+  --color-feedback-card-bg:     #f9fdff;   /* feedback form card — very light blue, matches the email "share your experience" card */
 
   /* ── Typography ───────────────────────────────────── */
   --font-mono:           'JetBrains Mono', monospace;
@@ -3599,7 +3600,7 @@ body {
   flex-direction: column;
   gap: var(--space-2);
   padding: var(--space-5) var(--space-4);
-  background-color: var(--color-surface);
+  background-color: var(--color-feedback-card-bg);
   border: var(--border-width-thick) solid var(--color-border);
   border-radius: var(--radius-xl);
 }
