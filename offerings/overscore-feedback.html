@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Share your Overscore experience — Felt Sense Movement</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261201a">
+</head>
+<body class="ov-body">
+
+  <main class="rr-page ofb-page">
+
+    <section class="ofb" aria-labelledby="ofb-title">
+      <a class="ofb__brand" href="../index.html">
+        <img class="ofb__logo" src="../assets/images/FSM-logo.png" alt="Felt Sense Movement logo" width="56" height="56">
+        <span>Felt Sense Movement</span>
+      </a>
+
+      <h1 class="ofb__title" id="ofb-title">How was The Overscore for you?</h1>
+      <p class="ofb__intro">A few words or lots of words, whatever comes. Answer whichever questions you like.</p>
+
+      <form class="ofb__form" action="https://formspree.io/f/mzdqdeap" method="POST">
+        <input type="hidden" name="_subject" value="Overscore feedback (Nov 2026)">
+        <input type="text" name="_gotcha" class="ov-ask__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label class="ofb__label" for="ofb-describe">1. How would you describe The Overscore?</label>
+        <textarea class="mobile-contact__input ofb__text" id="ofb-describe" name="describe_the_overscore" rows="4"></textarea>
+
+        <label class="ofb__label" for="ofb-experience">2. How would you describe your experience?</label>
+        <textarea class="mobile-contact__input ofb__text" id="ofb-experience" name="your_experience" rows="4"></textarea>
+
+        <label class="ofb__label" for="ofb-better">3. What would make the next one better?</label>
+        <p class="ofb__hint" id="ofb-better-hint">Saturday's facilitation, the score's structure, anything…</p>
+        <textarea class="mobile-contact__input ofb__text" id="ofb-better" name="make_it_better" rows="4" aria-describedby="ofb-better-hint"></textarea>
+
+        <fieldset class="ofb__choices">
+          <legend class="ofb__label">Can I share your words?</legend>
+          <label class="ofb__choice"><input type="radio" name="quote_permission" value="Quote me on the website"> Quote me on the website</label>
+          <label class="ofb__choice"><input type="radio" name="quote_permission" value="Quote me without my name"> Quote me without my name</label>
+          <label class="ofb__choice"><input type="radio" name="quote_permission" value="Keep my words private" checked> Keep my words private</label>
+        </fieldset>
+
+        <label class="ofb__label" for="ofb-name">Your name <span class="ofb__optional">(optional)</span></label>
+        <input class="mobile-contact__input" type="text" id="ofb-name" name="name" autocomplete="name">
+
+        <label class="ofb__label" for="ofb-email">Your email</label>
+        <input class="mobile-contact__input" type="email" id="ofb-email" name="email" autocomplete="email" required>
+
+        <label class="ofb__choice ofb__optin"><input type="checkbox" name="join_email_list" value="Yes"> Add me to the Felt Sense Movement email list</label>
+
+        <button class="mobile-contact__submit ofb__submit" type="submit">Send</button>
+        <p class="ov-ask__status ofb__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <form class="ofb__join" id="join" action="https://formspree.io/f/mzdqdeap" method="POST">
+        <input type="hidden" name="_subject" value="New Felt Sense Movement Newsletter Signup">
+        <input type="hidden" name="source" value="Overscore thank-you email">
+        <input type="text" name="_gotcha" class="ov-ask__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ofb__label" for="ofb-join-email">Just want updates? Join my email list.</label>
+        <div class="ov-ask__row">
+          <input class="mobile-contact__input" type="email" id="ofb-join-email" name="email" placeholder="Your email" autocomplete="email" required>
+          <button class="mobile-contact__submit" type="submit">Join</button>
+        </div>
+        <p class="ov-ask__status ofb__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="ofb__memo">Rather talk than type? Text a voice memo to <a href="sms:+15106933595">510-693-3595</a>.</p>
+    </section>
+
+  </main>
+
+  <script src="../ofb-page.js?v=20261201a" defer></script>
+</body>
+</html>

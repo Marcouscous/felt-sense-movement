@@ -3530,3 +3530,164 @@ body {
   font-weight: var(--font-weight-medium);
   color: var(--color-text);
 }
+
+/* ═══════════════════════════════════════════════════════
+   OVERSCORE FEEDBACK PAGE (offerings/overscore-feedback.html)
+   Linked from the post-event thank-you email. Reuses the
+   newsletter input/button styles and the .ov-ask honeypot/status.
+   ═══════════════════════════════════════════════════════ */
+
+.ofb-page {
+  min-height: 100vh;
+}
+
+.ofb {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4) var(--space-16);
+  font-family: var(--font-mono);
+  color: var(--color-text);
+}
+
+.ofb__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.ofb__logo {
+  width: var(--nav-logo);
+  height: var(--nav-logo);
+}
+
+.ofb__title {
+  margin: var(--space-4) 0 0;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.3;
+}
+
+.ofb__intro,
+.ofb__memo,
+.ofb__thanks {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+.ofb__memo a {
+  color: var(--color-text);
+}
+
+.ofb__thanks {
+  padding: var(--space-4);
+  font-weight: var(--font-weight-medium);
+  background-color: var(--color-save-event-bg);
+  border: var(--border-width-thick) solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.ofb__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5) var(--space-4);
+  background-color: var(--color-surface);
+  border: var(--border-width-thick) solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.ofb__label {
+  margin-top: var(--space-3);
+  padding: 0;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.ofb__label:first-of-type {
+  margin-top: 0;
+}
+
+.ofb__hint,
+.ofb__optional {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+  font-style: italic;
+}
+
+.ofb__form .mobile-contact__input {
+  flex: none;
+  height: var(--space-9);   /* 35px — same as the newsletter input */
+}
+
+.ofb__form .ofb__text {
+  height: auto;
+  min-height: 6rem;
+  padding: var(--space-2) var(--space-3);
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.ofb__choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.ofb__choice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+
+.ofb__choice input {
+  accent-color: var(--color-text);
+}
+
+.ofb__submit {
+  align-self: flex-start;
+  margin-top: var(--space-4);
+  padding: var(--space-2) var(--space-6);
+}
+
+.ofb__optin {
+  margin-top: var(--space-4);
+}
+
+.ofb__join {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5) var(--space-4);
+  background-color: var(--color-save-event-bg);
+  border: var(--border-width-thick) solid var(--color-border);
+  border-radius: var(--radius-xl);
+  scroll-margin-top: var(--space-6);
+}
+
+.ofb__join .mobile-contact__input {
+  height: var(--space-9);
+}
+
+@media (min-width: 650px) {
+  .ofb {
+    padding-top: var(--space-12);
+  }
+
+  .ofb__form {
+    padding: var(--space-6);
+  }
+}
