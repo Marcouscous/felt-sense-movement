@@ -249,6 +249,34 @@
     "description": "Friday Morning Dance Class rooted in the study and application of The Axis Syllabus©\n\nFacilitated by AS Teacher Candidate, Marcus van Duren\n\n$20 drop in / Notaflof\n\nA typical session includes zooming in on anatomy, bio-mechanics, movement motifs, improvisation, and grooving to music."
   },
   {
+    "date":        "2026-12-11",
+    "title":       "Kinetic Waves",
+    "location":    "The Finnish Hall",
+    "locationMap": "https://maps.app.goo.gl/ifuizXpKYZezpM6p8",
+    "link":        "offerings/kinetic-waves.html",
+    "category":    "class",
+    "offering":    "kinetic-waves",
+    "startTime":   "09:30",
+    "endTime":     "11:30",
+    "timeZone":    "America/Los_Angeles",
+    "theme":       "Recycling Energy, Elasticity & Pendulums",
+    "description": "Friday Morning Dance Class rooted in the study and application of The Axis Syllabus©\n\nFacilitated by AS Teacher Candidate, Marcus van Duren\n\n$20 drop in / Notaflof\n\nA typical session includes zooming in on anatomy, bio-mechanics, movement motifs, improvisation, and grooving to music."
+  },
+  {
+    "date":        "2026-12-18",
+    "title":       "Kinetic Waves",
+    "location":    "The Finnish Hall",
+    "locationMap": "https://maps.app.goo.gl/ifuizXpKYZezpM6p8",
+    "link":        "offerings/kinetic-waves.html",
+    "category":    "class",
+    "offering":    "kinetic-waves",
+    "startTime":   "09:30",
+    "endTime":     "11:30",
+    "timeZone":    "America/Los_Angeles",
+    "theme":       "Oblique Entries/Exits, Landing and Launching Pads",
+    "description": "Friday Morning Dance Class rooted in the study and application of The Axis Syllabus©\n\nFacilitated by AS Teacher Candidate, Marcus van Duren\n\n$20 drop in / Notaflof\n\nA typical session includes zooming in on anatomy, bio-mechanics, movement motifs, improvisation, and grooving to music."
+  },
+  {
     "date":        "2026-11-19",
     "title":       "Pre-Jam Contact Improv Class",
     "location":    "The Finnish Hall",
